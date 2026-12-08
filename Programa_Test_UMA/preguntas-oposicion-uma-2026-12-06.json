@@ -1,0 +1,806 @@
+[
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Según la Ley Orgánica 2/2023, del Sistema Universitario (LOSU), ¿cómo se elige al Rector o Rectora de una universidad pública?",
+    "opciones": [
+      "Por el Claustro Universitario mediante mayoría absoluta en primera votación.",
+      "Mediante elección directa por sufragio universal ponderado por todos los miembros de la comunidad universitaria.",
+      "Por el Consejo de Gobierno a propuesta del Consejo Social.",
+      "Por el Consejo de Gobierno de la Comunidad Autónoma previa audiencia del Claustro."
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 51.2 de la LOSU: El Rector o Rectora será elegido mediante elección directa por sufragio universal ponderado por todos los miembros de la comunidad universitaria."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "De acuerdo con la LOSU, el voto ponderado para la elección de Rector o Rectora garantizará que el profesorado de los cuerpos docentes universitarios y profesorado permanente laboral tenga una representación:",
+    "opciones": [
+      "Superior al 60 por ciento.",
+      "Exactamente del 55 por ciento.",
+      "Mayor al 50 por ciento (mayoría).",
+      "Igual al 40 por ciento."
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 51.2 de la LOSU: En todo caso, el voto del personal docente e investigador permanente (cuerpos docentes universitarios y profesorado permanente laboral) tendrá una ponderación mayoritaria (más del 50%)."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Según el artículo 47 de la LOSU, ¿quién preside el Consejo de Gobierno de la Universidad?",
+    "opciones": [
+      "El Presidente del Consejo Social.",
+      "El Secretario General de la Universidad.",
+      "El Rector o Rectora.",
+      "El Gerente o la Gerenta."
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 47.2 de la LOSU: El Consejo de Gobierno estará presidido por el Rector o Rectora, y formarán parte del mismo, como miembros natos, el Secretario o Secretaria General y el o la Gerente."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Conforme a la LOSU, ¿qué órgano es el encargado de la supervisión de las actividades de carácter económico de la universidad y del rendimiento de sus servicios?",
+    "opciones": [
+      "La Gerencia.",
+      "El Consejo Social.",
+      "La Intervención Interna.",
+      "El Claustro Universitario."
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 48 de la LOSU: El Consejo Social es el órgano de participación y representación de la sociedad, al que corresponde la supervisión de las actividades de carácter económico y del rendimiento de los servicios."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Según la LOSU, ¿quién propone y nombra al Gerente o Gerenta de una universidad pública?",
+    "opciones": [
+      "Lo propone el Consejo Social y lo nombra la Consejería competente.",
+      "Lo propone y nombra el Rector o Rectora de acuerdo con el Consejo Social, atendiendo a criterios de competencia profesional y experiencia.",
+      "Lo elige el Claustro Universitario por mayoría simple.",
+      "Lo nombra el Consejo de Gobierno a propuesta del Secretario General."
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 50.1 de la LOSU: El o la Gerente será propuesto y nombrado por el Rector o Rectora de acuerdo con el Consejo Social, atendiendo a criterios de competencia profesional y experiencia."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "En la Universidad de Málaga, ¿qué órgano colegiado es el encargado de aprobar la programación plurianual y el presupuesto anual de la Universidad?",
+    "opciones": [
+      "El Claustro Universitario.",
+      "El Consejo Social, a propuesta del Consejo de Gobierno.",
+      "El Consejo de Gobierno, sin intervención posterior.",
+      "La Junta Consultiva."
+    ],
+    "correcta": 1,
+    "explicacion": "Conforme a la LOSU y los Estatutos de la UMA, corresponde al Consejo de Gobierno proponer el presupuesto y la programación plurianual, y al Consejo Social su aprobación definitiva."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Según los Estatutos de la Universidad de Málaga, ¿a quién corresponde la fe pública de los actos y acuerdos de los órganos colegiados de gobierno general de la Universidad?",
+    "opciones": [
+      "Al Gerente.",
+      "Al Vicerrector de Coordinación Universitaria.",
+      "Al Secretario General.",
+      "Al Jefe de Gabinete del Rectorado."
+    ],
+    "correcta": 2,
+    "explicacion": "Estatutos UMA y art. 50.2 LOSU: El Secretario o Secretaria General actúa como fedatario de los actos y acuerdos de los órganos colegiados de representación y gobierno de la Universidad."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "De acuerdo con la LOSU, ¿puede el Gerente o Gerenta ejercer funciones docentes o investigadoras durante el desempeño de su cargo?",
+    "opciones": [
+      "Sí, a tiempo parcial sin necesidad de autorización.",
+      "No, el Gerente no podrá ejercer funciones docentes ni investigadoras.",
+      "Sí, siempre que pertenezca a un cuerpo docente universitario.",
+      "Únicamente en estudios de posgrado y doctorado."
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 50.1 de la LOSU: El o la Gerente se dedicará a tiempo completo a las funciones propias de su cargo y no podrá desempeñar funciones docentes ni investigadoras."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Según la LOSU, ¿cuál es el porcentaje mínimo de representación del estudiantado en el Claustro Universitario?",
+    "opciones": [
+      "Un 15 por ciento.",
+      "Un 20 por ciento.",
+      "Un 25 por ciento.",
+      "Un 30 por ciento."
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 46.2 de la LOSU: En el Claustro Universitario el estudiantado contará con una representación mínima del 25 por ciento."
+  },
+  {
+    "tema": "Tema 7 · Estatutos UMA y LOSU",
+    "pregunta": "Según los Estatutos de la Universidad de Málaga, ¿quiénes son los órganos básicos encargados de organizar y desarrollar la investigación y las enseñanzas propias de una o varias áreas de conocimiento?",
+    "opciones": [
+      "Las Facultades y Escuelas.",
+      "Los Departamentos.",
+      "Los Institutos Universitarios de Investigación.",
+      "Los Colegios Mayores."
+    ],
+    "correcta": 1,
+    "explicacion": "Estatutos UMA: Los Departamentos son las unidades de docencia e investigación encargadas de coordinar las enseñanzas de uno o varios ámbitos del conocimiento en uno o varios centros."
+  },
+  {
+    "tema": "Supremacía de la Constitución",
+    "pregunta": "¿A qué órgano corresponde en exclusiva el control de constitucionalidad de las Leyes y demás normas con rango de ley en el Estado español?",
+    "opciones": [
+      "A cualquier órgano judicial siguiendo el modelo de Judicial review",
+      "Al Tribunal Supremo",
+      "Al Tribunal Constitucional, órgano único previsto en el Título IX",
+      "A las Cortes Generales a través de sus servicios jurídicos"
+    ],
+    "correcta": 2,
+    "explicacion": "El control de constitucionalidad de las Leyes y demás normas con rango de ley corresponde en exclusiva al Tribunal Constitucional, que es un órgano único en nuestro país, previsto directamente en la Constitución (Título IX)."
+  },
+  {
+    "tema": "Reforma constitucional",
+    "pregunta": "¿Quiénes están legitimados para ostentar la iniciativa de la reforma constitucional según el texto?",
+    "opciones": [
+      "Únicamente el Gobierno y el Congreso de los Diputados",
+      "El Gobierno, el Congreso de los Diputados, el Senado y los Parlamentos autonómicos",
+      "El Gobierno, el Congreso de los Diputados y el Senado, excluyendo a las Comunidades Autónomas",
+      "El pueblo español mediante iniciativa legislativa popular"
+    ],
+    "correcta": 1,
+    "explicacion": "La iniciativa de la reforma constitucional corresponde a los siguientes sujetos legitimados: Gobierno, Congreso de los Diputados, Senado y Parlamentos autonómicos."
+  },
+  {
+    "tema": "Reforma constitucional",
+    "pregunta": "Según el procedimiento de reforma ordinario (artículo 167), si no hay acuerdo inicial entre el Congreso y el Senado y se crea una Comisión paritaria para presentar un nuevo texto, ¿qué mayorías se exigen para su aprobación en ambas Cámaras?",
+    "opciones": [
+      "Mayoría absoluta en el Congreso y mayoría de 3/5 en el Senado",
+      "Mayoría de 2/3 en el Congreso y mayoría absoluta en el Senado",
+      "Mayoría de 3/5 en el Congreso y mayoría absoluta en el Senado",
+      "Mayoría de 3/5 en ambas Cámaras"
+    ],
+    "correcta": 2,
+    "explicacion": "Si no hay acuerdo, se crea una Comisión paritaria donde se presenta un nuevo texto y se vuelve a votar: mayoría de 3/5 en el Congreso y mayoría absoluta en el Senado."
+  },
+  {
+    "tema": "Reforma constitucional",
+    "pregunta": "¿Cuál es el objeto material que exige obligatoriamente la aplicación del procedimiento de reforma constitucional agravado o extraordinario (artículo 168)?",
+    "opciones": [
+      "Cualquier modificación del Título I en su integridad",
+      "La reforma total de la Constitución o la parcial que afecte al Título Preliminar, Sección 1ª Capítulo II Título I (arts. 15-29) o al Título II",
+      "La modificación exclusiva del Título VIII sobre organización territorial",
+      "Cualquier reforma que afecte a los principios rectores de la política social y económica"
+    ],
+    "correcta": 1,
+    "explicacion": "El procedimiento agravado tiene como objeto la reforma total de la Constitución o la reforma parcial que afecte al Título Preliminar, Sección 1ª Capítulo II Título I (arts. 15-29) o al Título II."
+  },
+  {
+    "tema": "Reforma constitucional",
+    "pregunta": "De acuerdo con el texto, ¿cuándo está prohibido iniciar una reforma constitucional?",
+    "opciones": [
+      "Durante los períodos de sesiones extraordinarias de las Cámaras",
+      "En tiempos de guerra o durante la vigencia de los estados excepcionales del artículo 116 de la CE",
+      "Durante la tramitación de los Presupuestos Generales del Estado",
+      "En los seis primeros meses de legislatura de las Cortes Generales"
+    ],
+    "correcta": 1,
+    "explicacion": "Existe prohibición de iniciar una reforma constitucional en tiempos de guerra o durante la vigencia de los estados excepcionales de art. 116 CE."
+  },
+  {
+    "tema": "Contenido de la Constitución",
+    "pregunta": "¿Cómo se distribuye formalmente el articulado y las disposiciones de la Constitución española según el temario?",
+    "opciones": [
+      "169 artículos distribuidos en diez Títulos, más cinco disposiciones adicionales",
+      "169 artículos, distribuidos en once Títulos, cuatro Disposiciones Adicionales, nueve Disposiciones Transitorias, una Final y una Derogatoria",
+      "150 artículos distribuidos en once Títulos y seis disposiciones transitorias",
+      "170 artículos distribuidos en doce Títulos y una disposición derogatoria única"
+    ],
+    "correcta": 1,
+    "explicacion": "La Constitución cuenta con 169 artículos, distribuidos en once Títulos (Título Preliminar y Títulos I al X), cuatro Disposiciones Adicionales, nueve Disposiciones Transitorias, una Disposición Final y una Disposición Derogatoria."
+  },
+  {
+    "tema": "Derechos fundamentales",
+    "pregunta": "Dentro del Título I de la Constitución, ¿dónde se ubican específicamente los derechos fundamentales que cuentan con un mayor nivel de protección?",
+    "opciones": [
+      "En el Capítulo Primero",
+      "En la Sección primera del Capítulo segundo, abarcando del artículo 15 al 29 (más el 30.2)",
+      "En el Capítulo Tercero, de los artículos 39 al 52",
+      "En el Título Preliminar"
+    ],
+    "correcta": 1,
+    "explicacion": "Los derechos fundamentales son aquellos que, debido a su importancia, han sido blindados con una mayor protección. Estos derechos son los de la Sección Primera del Capítulo Segundo del Título Primero de nuestra Constitución, del artículo 15 al 29 (sumándose el 30.2 sobre objeción de conciencia)."
+  },
+  {
+    "tema": "Suspensión de los derechos y libertades",
+    "pregunta": "¿Cuál es la duración máxima inicial y el régimen de prórroga del estado de excepción según el texto?",
+    "opciones": [
+      "Duración máxima de quince días, prorrogable por otro plazo igual",
+      "Duración máxima de sesenta días sin posibilidad de prórroga",
+      "Duración máxima de treinta días, prorrogable exclusivamente por otro plazo igual, con nueva autorización del Congreso de los Diputados",
+      "Duración indefinida hasta que cesen las causas que lo motivaron"
+    ],
+    "correcta": 2,
+    "explicacion": "El estado de excepción tiene una duración máxima de treinta días, prorrogable exclusivamente por otro plazo igual, con nueva autorización del Congreso de los Diputados."
+  },
+  {
+    "tema": "Suspensión de los derechos y libertades",
+    "pregunta": "¿Qué órgano es el competente para declarar el estado de sitio y bajo qué condición previa?",
+    "opciones": [
+      "Lo puede declarar el Gobierno por decreto con una duración máxima de quince días",
+      "Lo puede declarar el Congreso de los Diputados, pero solo si previamente se lo ha propuesto el Gobierno",
+      "Lo declara el Rey a propuesta exclusiva del Consejo de Ministros",
+      "Lo declara el Senado con la autorización previa de las comunidades autónomas afectadas"
+    ],
+    "correcta": 1,
+    "explicacion": "El estado de sitio está motivado por una insurrección o acto de fuerza contra la soberanía o independencia de España... Lo puede declarar el Congreso de los Diputados, pero solo si previamente se lo ha propuesto el Gobierno."
+  },
+  {
+    "tema": "Suspensión de los derechos y libertades",
+    "pregunta": "Respecto al estado de alarma, ¿cuál es su causa motivadora y quién es el órgano competente para declararlo inicialmente?",
+    "opciones": [
+      "Motivado por insurrección y declarado por el Congreso de los Diputados",
+      "Motivado por catástrofes naturales, epidemias graves o paralización de servicios públicos esenciales; lo puede declarar el Gobierno por decreto",
+      "Motivado por graves alteraciones del orden público y declarado por el Senado",
+      "Motivado por guerra o actos de fuerza y declarado por el Presidente del Gobierno"
+    ],
+    "correcta": 1,
+    "explicacion": "Estado de alarma: motivado por catástrofes naturales, paralización de servicios públicos esenciales, epidemias graves o desabastecimiento de productos de primera necesidad. Lo puede declarar el Gobierno por decreto con una duración máxima de quince días..."
+  },
+  {
+    "tema": "Disposiciones Generales",
+    "pregunta": "¿A través de qué norma se pueden establecer trámites adicionales o distintos a los contemplados en la Ley 39/2015?",
+    "opciones": [
+      "Mediante Real Decreto del Consejo de Ministros.",
+      "Solo mediante ley, cuando resulte eficaz, proporcionado y necesario para la consecución de los fines propios del procedimiento, y de manera motivada.",
+      "Mediante orden ministerial o acuerdo del órgano competente.",
+      "Por cualquier reglamento dictado por las Comunidades Autónomas."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 1.2: Solo mediante ley, cuando resulte eficaz, proporcionado y necesario para la consecución de los fines propios del procedimiento, y de manera motivada, podrán incluirse trámites adicionales o distintos a los contemplados en esta Ley."
+  },
+  {
+    "tema": "Disposiciones Generales",
+    "pregunta": "Según el artículo 2 de la Ley 39/2015, ¿cómo se rigen las Universidades públicas?",
+    "opciones": [
+      "Exclusivamente por la Ley 39/2015.",
+      "Por su normativa específica y supletoriamente por las previsiones de esta Ley.",
+      "Como entidades de derecho privado en todo caso.",
+      "Por los Estatutos de Autonomía de cada Comunidad Autónoma exclusivamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 2.2.c): Las Universidades públicas, que se regirán por su normativa específica y supletoriamente por las previsiones de esta Ley."
+  },
+  {
+    "tema": "Disposiciones Generales",
+    "pregunta": "De acuerdo con el ámbito subjetivo de aplicación de la Ley 39/2015, ¿qué norma rige a las Corporaciones de Derecho Público?",
+    "opciones": [
+      "Se rigen íntegramente por la Ley 39/2015 sin excepciones.",
+      "Se rigen por su normativa específica en el ejercicio de las funciones públicas que les hayan sido atribuidas por Ley o delegadas por una Administración Pública, y supletoriamente por la presente Ley.",
+      "Quedan excluidas del ámbito de aplicación de la Ley.",
+      "Se rigen exclusivamente por el Derecho Privado."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 2.4: Las Corporaciones de Derecho Público se regirán por su normativa específica en el ejercicio de las funciones públicas que les hayan sido atribuidas por Ley o delegadas por una Administración Pública, y supletoriamente por la presente Ley."
+  },
+  {
+    "tema": "Disposiciones Generales",
+    "pregunta": "¿Qué materias quedan expresamente exceptuadas de la aplicación general de la Ley 39/2015 rigiéndose por su normativa específica y supletoriamente por esta?",
+    "opciones": [
+      "La contratación pública del sector estatal.",
+      "La aplicación de los tributos y revisión en materia tributaria y aduanera, entre otras.",
+      "Los expedientes de contratación de las Universidades Públicas.",
+      "La concesión de becas del Ministerio de Educación."
+    ],
+    "correcta": 1,
+    "explicacion": "Disposiciones adicionales / Especialidades por razón de la materia: entre las que cabe destacar las de aplicación de los tributos y revisión en materia tributaria y aduanera."
+  },
+  {
+    "tema": "Interesados en el procedimiento",
+    "pregunta": "Conforme al artículo 3 de la Ley 39/2015, ¿tienen capacidad de obrar los grupos de afectados y las uniones y entidades sin personalidad jurídica?",
+    "opciones": [
+      "No, en ningún caso por carecer de personalidad jurídica.",
+      "Sí, siempre y en todo procedimiento administrativo.",
+      "Sí, cuando la Ley así lo declare expresamente.",
+      "Solo si cuentan con una autorización judicial previa."
+    ],
+    "correcta": 2,
+    "explicacion": "Artículo 3.c): Cuando la Ley así lo declare expresamente, los grupos de afectados, las uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos."
+  },
+  {
+    "tema": "Interesados en el procedimiento",
+    "pregunta": "En relación con la capacidad de obrar de los menores de edad en el procedimiento administrativo, señale la afirmación correcta:",
+    "opciones": [
+      "Los menores de edad nunca tienen capacidad de obrar en vía administrativa.",
+      "Tienen capacidad de obrar para el ejercicio y defensa de aquellos de sus derechos e intereses cuya actuación esté permitida por el ordenamiento jurídico sin asistencia, excepto los menores incapacitados cuando la extensión afecte a esos derechos.",
+      "Tienen capacidad plena para cualquier trámite si son mayores de 16 años.",
+      "Necesitan siempre la asistencia obligatoria de la persona que ejerza la patria potestad."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 3.b): Los menores de edad para el ejercicio y defensa de aquellos de sus derechos e intereses cuya actuación esté permitida por el ordenamiento jurídico sin la asistencia de la persona que ejerza la patria potestad, tutela o curatela. Se exceptúa el supuesto de los menores incapacitados..."
+  },
+  {
+    "tema": "Interesados en el procedimiento",
+    "pregunta": "¿Quiénes se consideran interesados en el procedimiento administrativo según el artículo 4 de la Ley 39/2015?",
+    "opciones": [
+      "Únicamente quienes promuevan el procedimiento como titulares de derechos.",
+      "Quienes lo promuevan como titulares de derechos o intereses legítimos, los que sin haberlo iniciado tengan derechos afectados, y los que con intereses legítimos se personen mientras no haya recaído resolución definitiva.",
+      "Exclusivamente las asociaciones y organizaciones representativas de intereses económicos.",
+      "Cualquier ciudadano mayor de edad residente en el territorio nacional."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 4.1: a) Quienes lo promuevan como titulares de derechos... b) Los que, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados... c) Aquellos cuyos intereses legítimos... puedan resultar afectados y se personen en el procedimiento en tanto no haya recaído resolución definitiva."
+  },
+  {
+    "tema": "Interesados en el procedimiento",
+    "pregunta": "Si la condición de interesado en un procedimiento administrativo deriva de una relación jurídica transmisible, ¿qué ocurre con el derecho-habiente?",
+    "opciones": [
+      "Debe iniciar un nuevo procedimiento desde el principio.",
+      "Pierde el derecho a continuar el procedimiento si este ya está avanzado.",
+      "Sucederá en tal condición cualquiera que sea el estado del procedimiento.",
+      "Necesita la conformidad expresa de la Administración para subrogarse."
+    ],
+    "correcta": 2,
+    "explicacion": "Artículo 4.3: Cuando la condición de interesado derivase de alguna relación jurídica transmisible, el derecho-habiente sucederá en tal condición cualquiera que sea el estado del procedimiento."
+  },
+  {
+    "tema": "Disposiciones Generales",
+    "pregunta": "Según el artículo 2 de la Ley 39/2015, ¿cómo se integra el sector público institucional?",
+    "opciones": [
+      "Por la Administración General del Estado y las Comunidades Autónomas exclusivamente.",
+      "Por los organismos públicos y entidades de derecho público vinculados o dependientes, las entidades de derecho privado vinculadas o dependientes (cuando ejerzan potestades o según normas de la Ley) y las Universidades públicas.",
+      "Únicamente por las entidades locales y sus organismos autónomos.",
+      "Por todas las fundaciones de iniciativa privada."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 2.2: El sector público institucional se integra por: a) Cualesquiera organismos públicos y entidades de derecho público... b) Las entidades de derecho privado... c) Las Universidades públicas..."
+  },
+  {
+    "tema": "Disposiciones Generales",
+    "pregunta": "Conforme al artículo 1 de la Ley 39/2015, ¿cu qué se refiere específicamente el objeto de la ley en relación con la potestad reglamentaria y la iniciativa legislativa?",
+    "opciones": [
+      "A regular el coste económico de las publicaciones en los boletines oficiales.",
+      "A regular los principios a los que se ha de ajustar el ejercicio de la iniciativa legislativa y la potestad reglamentaria.",
+      "A prohibir la iniciativa legislativa a las Entidades Locales.",
+      "A establecer el número máximo de leyes que se pueden aprobar al año."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 1.1: La presente Ley tiene por objeto regular los requisitos de validez y eficacia de los actos administrativos, el procedimiento administrativo común... así como los principios a los que se ha de ajustar el ejercicio de la iniciativa legislativa y la potestad reglamentaria."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "Según el artículo 2 del Código Civil, ¿cuándo entran en vigor las leyes si en ellas no se dispone otra cosa?",
+    "opciones": [
+      "A los diez días de su completa publicación en el Boletín Oficial del Estado",
+      "A los veinte días de su completa publicación en el Boletín Oficial del Estado",
+      "A los treinta días de su completa publicación en el Boletín Oficial del Estado",
+      "De forma inmediata el mismo día de su publicación en el Boletín Oficial del Estado"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 2 del Código Civil: Las leyes entrarán en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "¿Qué valor tienen las disposiciones administrativas que vulneren la Constitución, las leyes u otras disposiciones administrativas de rango superior, según la Ley 39/2015 citada en el texto?",
+    "opciones": [
+      "Serán meramente anulables",
+      "Serán consideradas irregulares sin más efectos",
+      "Serán nulas de pleno derecho",
+      "Estarán sujetas a convalidación obligatoria por el Consejo de Ministros"
+    ],
+    "correcta": 2,
+    "explicacion": "Artículo 47 Nulidad de pleno derecho de la Ley 39/2015: También serán nulas de pleno derecho las disposiciones administrativas que vulneren la Constitución, las leyes u otras disposiciones administrativas de rango superior..."
+  },
+  {
+    "tema": "La Constitución Española",
+    "pregunta": "¿En qué fecha exacta fue sancionada la Constitución Española de 1978 por el rey Juan Carlos I?",
+    "opciones": [
+      "6 de diciembre de 1978",
+      "27 de diciembre de 1978",
+      "29 de diciembre de 1978",
+      "31 de diciembre de 1978"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario: Ratificada en referéndum el 6 de diciembre de 1978. Sancionada por el rey Juan Carlos I, el 27 de diciembre de 1978. Publicada en el BOE el 29 de diciembre de 1978."
+  },
+  {
+    "tema": "La Constitución Española",
+    "pregunta": "¿Cuántas veces se ha reformado la Constitución Española de 1978 según el texto del temario?",
+    "opciones": [
+      "Una única vez",
+      "En dos ocasiones",
+      "En tres ocasiones",
+      "No se ha reformado nunca"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario: Se ha reformado en dos ocasiones. La primera, el 27 de agosto de 1992... y la más reciente, en 2011, para cambiar la redacción del famoso artículo 135..."
+  },
+  {
+    "tema": "Derecho Comunitario",
+    "pregunta": "Dentro del Derecho derivado de la Unión Europea, ¿cuál de las siguientes categorías de normas comunitarias se define por tener un alcance general, obligar directamente en todos sus elementos y no requerir acto formal de recepción en el Derecho interno?",
+    "opciones": [
+      "La Directiva",
+      "El Reglamento",
+      "La Decisión",
+      "El Dictamen"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario sobre Reglamento: tiene la misma funcionalidad que una ley; se define por las notas de generalidad y directa aplicabilidad; obliga directamente... sin que sea necesario un acto formal de recepción en el Derecho interno."
+  },
+  {
+    "tema": "Derecho Comunitario",
+    "pregunta": "Respecto a la Directiva europea, ¿a quién obliga directamente según se detalla en el temario?",
+    "opciones": [
+      "Directamente a los ciudadanos de los Estados miembros desde su adopción",
+      "Exclusivamente al Tribunal de Justicia de la Unión Europea",
+      "A los Estados miembros destinatarios para que incorporen o transpongan determinadas disposiciones a su Derecho interno",
+      "A las autoridades locales de forma automática sin intervención estatal"
+    ],
+    "correcta": 2,
+    "explicacion": "Texto del temario sobre Directiva: Es una norma que no obliga directamente a los ciudadanos, sino a los Estados para que incorporen o transpongan determinados disposiciones a su Derecho interno."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "De acuerdo con el artículo 1 del Código Civil, ¿en qué defecto se aplicarán los principios generales del Derecho?",
+    "opciones": [
+      "Exclusivamente en defecto de ley",
+      "En defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico",
+      "Por delante de la costumbre y de la ley ordinaria",
+      "Solamente cuando lo ordene expresamente el Tribunal Supremo"
+    ],
+    "correcta": 1,
+    "explicacion": "Código Civil art. 1.4: Los principios generales del Derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "¿Cómo define el Código Civil el papel de la jurisprudencia en el ordenamiento jurídico español?",
+    "opciones": [
+      "Constituye una fuente directa de rango superior a los reglamentos",
+      "Deroga automáticamente las leyes contrarias a sus sentencias",
+      "Complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del Derecho",
+      "Tiene carácter vinculante absoluto para todos los ciudadanos por igual"
+    ],
+    "correcta": 2,
+    "explicacion": "Código Civil art. 1.6: La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del Derecho."
+  },
+  {
+    "tema": "La Constitución Española",
+    "pregunta": "¿A qué órgano corresponde exclusivamente el control previo de constitucionalidad de los tratados internacionales según el artículo 95.2 de la Constitución y el texto?",
+    "opciones": [
+      "Al Consejo de Estado",
+      "Al Tribunal Supremo",
+      "Al Tribunal Constitucional",
+      "A las Cortes Generales"
+    ],
+    "correcta": 2,
+    "explicacion": "Artículo 95.2 CE: El Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe o no esa contradicción."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "Según el sistema de fuentes directas e indirectas del temario, ¿cómo se clasifica la Jurisprudencia?",
+    "opciones": [
+      "Fuente directa de carácter subsidiario",
+      "Fuente indirecta",
+      "Norma con rango de ley",
+      "Fuente directa de primer orden"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario - FUENTES INDIRECTAS: -La Jurisprudencia -Los Tratados Internacionales (no publicados íntegramente en el BOE)."
+  },
+  {
+    "tema": "La Constitución Española",
+    "pregunta": "Según el texto, ¿qué tipo de procedimiento de revisión constitucional se exige para las normas fundamentales (como las del Título Preliminar y la sección 1ª del Capítulo II del Título I)?",
+    "opciones": [
+      "Modificación simple mediante mayoría de tres quintos en el Congreso",
+      "Revisión total que implica mayoría de dos terceras partes, disolución inmediata de las Cortes, ratificación y nuevo texto sometido a referéndum",
+      "Aprobación por mayoría absoluta del Gobierno y posterior real decreto",
+      "Simple acuerdo entre el Congreso y el Senado sin referéndum obligatorio"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario: Su revisión se equipara con la revisión total... aprobación de la iniciativa por mayoría de dos tercios de ambas Cámaras, disolución inmediata de las Cortes, ratificación... y su posterior sometimiento a referéndum."
+  },
+  {
+    "tema": "Derecho Administrativo",
+    "pregunta": "¿Quién define el Derecho Administrativo como “el conjunto de normas de Derecho Público interno que regulan la organización y actividad de las Administraciones públicas”?",
+    "opciones": [
+      "Zanobini",
+      "Garrido Falla",
+      "Entrena Cuesta",
+      "El Código Civil"
+    ],
+    "correcta": 2,
+    "explicacion": "Texto del temario: ENTRENA CUESTA define el Derecho Administrativo como “el conjunto de normas de Derecho Público interno que regulan la organización y actividad de las Administraciones públicas”."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "De acuerdo con el principio de jerarquía normativa recogido en el texto y en el Código Civil:",
+    "opciones": [
+      "Las disposiciones administrativas pueden modificar excepcionalmente las leyes",
+      "Carecerán de validez las disposiciones que contradigan otra de rango superior",
+      "La costumbre prevalece siempre sobre el derecho escrito administrativo",
+      "Los reglamentos autonómicos se sitúan por encima de la Constitución"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario / Código Civil art. 1.2: “carecerán de validez las disposiciones que contradigan otra de rango superior”."
+  },
+  {
+    "tema": "Derecho Comunitario",
+    "pregunta": "¿Cómo se denominan las dos fuentes primarias básicas o Derecho originario actual de la Unión Europea que entraron en vigor el 1 de diciembre de 2009?",
+    "opciones": [
+      "Tratado de Roma y Tratado de París",
+      "Tratado de Maastricht y Tratado de Niza",
+      "Tratado de la Unión Europea y Tratado de Funcionamiento de la Unión Europea",
+      "Tratado de Lisboa y Constitución Europea"
+    ],
+    "correcta": 2,
+    "explicacion": "Texto del temario: En la actualidad los Tratados básicos son el Tratado de la Unión Europea y el Tratado de Funcionamiento de la Unión Europea (ambos entraron en vigor desde el 1 de diciembre de 2009)."
+  },
+  {
+    "tema": "La Constitución Española",
+    "pregunta": "Según el artículo 9.3 de la Constitución Española mencionado en el temario, ¿qué principio garantiza expresamente la Constitución además de otros?",
+    "opciones": [
+      "El principio de jerarquía normativa",
+      "El principio de reserva presupuestaria automática",
+      "El principio de primacía reglamentaria",
+      "El principio de delegación legislativa permanente"
+    ],
+    "correcta": 0,
+    "explicacion": "Texto del temario / Art. 9.3 de la CE: “la Constitución garantiza el principio de jerarquía normativa…”"
+  },
+  {
+    "tema": "Derecho Comunitario",
+    "pregunta": "En el ámbito del Derecho de la Unión Europea, ¿cuál es la finalidad de las recomendaciones y los dictámenes?",
+    "opciones": [
+      "Obligar directamente a los Estados miembros bajo sanción económica",
+      "Derogar las leyes nacionales que se opongan a los objetivos comunitarios",
+      "Servir de orientación a las políticas o actuaciones concretas de los Estados miembros, al no ser actos normativos vinculantes",
+      "Modificar el Tratado de Funcionamiento de la Unión Europea"
+    ],
+    "correcta": 2,
+    "explicacion": "Texto del temario: Recomendaciones y dictámenes: no son actos normativos (y por tanto no son vinculantes para los Estados), sua finalidad es servir de orientación a las políticas o actuaciones concretas de los Estados miembros."
+  },
+  {
+    "tema": "Fuentes del Derecho",
+    "pregunta": "Según el orden jerárquico de las fuentes del Derecho Administrativo expuesto en el temario, ¿qué ocupa la posición inmediatamente posterior a la Ley (Orgánicas, Ordinarias y disposiciones con fuerza de ley)?",
+    "opciones": [
+      "La costumbre",
+      "Los Reglamentos",
+      "Los Principios Generales del Derecho",
+      "La Jurisprudencia"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto del temario (orden jerárquico): 3.º Las Leyes (Orgánicas y Ordinarias, y disposiciones normativas con fuerza de ley). 4.º Los Reglamentos. 5.º La costumbre."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Qué órgano de la Universidad de Málaga es el competente para la aprobación definitiva de los Planes de Igualdad según el régimen jurídico aplicable?",
+    "opciones": [
+      "El Consejo Social",
+      "El Consejo de Gobierno",
+      "El Claustro Universitario",
+      "El Rectorado"
+    ],
+    "correcta": 1,
+    "explicacion": "El Consejo de Gobierno es el órgano competente para la aprobación de los Planes de Igualdad en el ámbito de la UMA conforme a la normativa interna y estructura organizativa."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "En relación con los plazos de evaluación de los Planes de Igualdad en la Universidad de Málaga, ¿con qué periodicidad mínima se debe realizar el seguimiento de las medidas adoptadas?",
+    "opciones": [
+      "Anual",
+      "Semestral",
+      "Bienal",
+      "Cuatrienal"
+    ],
+    "correcta": 0,
+    "explicacion": "El seguimiento y evaluación de las medidas del Plan de Igualdad se establece con carácter anual para garantizar el cumplimiento de los objetivos previstos."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "Señala cuál de los siguientes colectivos está expresamente excluido del ámbito de aplicación general de las medidas específicas de conciliación del Plan de Igualdad de la UMA:",
+    "opciones": [
+      "Personal Docente e Investigador (PDI)",
+      "Personal de Administración y Servicios (PAS)",
+      "Personal externo subcontratado por empresas ajenas",
+      "Estudiantes de postgrado"
+    ],
+    "correcta": 2,
+    "explicacion": "El personal externo perteneciente a empresas subcontratadas queda excluido del ámbito de aplicación directa de los Planes de Igualdad propios del personal de la Universidad de Málaga."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Cuál es la vigencia ordinaria establecida habitualmente para los Planes de Igualdad en el ámbito universitario de la UMA antes de su total renovación?",
+    "opciones": [
+      "2 años",
+      "4 años",
+      "5 años",
+      "Indefinida"
+    ],
+    "correcta": 1,
+    "explicacion": "Los Planes de Igualdad tienen una vigencia estándar de 4 años, momento en el cual se procede a una evaluación global y a la negociación de un nuevo plan."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "Dentro de la estructura organizativa para la igualdad en la UMA, ¿qué unidad o comisión asume las funciones de seguimiento técnico del Plan de Igualdad?",
+    "opciones": [
+      "La Comisión Paritaria de Igualdad",
+      "La Inspección de Servicios",
+      "La Gerencia",
+      "La Comisión de Reclamaciones"
+    ],
+    "correcta": 0,
+    "explicacion": "La Comisión Paritaria de Igualdad es el órgano encargado del seguimiento, control y evaluación de la aplicación del Plan de Igualdad en la Universidad de Málaga."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "En materia de plazos procedimentales, una vez finalizada la vigencia de un Plan de Igualdad, ¿en qué plazo máximo orientativo debe iniciarse el proceso de elaboración del diagnóstico para el nuevo plan?",
+    "opciones": [
+      "3 meses antes",
+      "6 meses antes",
+      "1 año antes",
+      "No existe plazo previo regulado"
+    ],
+    "correcta": 1,
+    "explicacion": "Se prevé iniciar los trabajos del nuevo diagnóstico con una antelación de 6 meses respecto a la fecha de expiración del plan en curso."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "De acuerdo con las excepciones contempladas en los protocolos de acoso de la UMA integrados en los Planes de Igualdad, ¿cuándo se suspende cautelarmente el procedimiento administrativo?",
+    "opciones": [
+      "Nunca, el procedimiento es improrrogable",
+      "Cuando exista un procedimiento judicial penal concurrente sobre los mismos hechos",
+      "A petición exclusiva del presunto acosador",
+      "Cuando transcurran más de 15 días sin actividad"
+    ],
+    "correcta": 1,
+    "explicacion": "La existencia de un procedimiento judicial penal abierto por los mismos hechos constituye causa de suspensión temporal del procedimiento administrativo interno por acoso."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Qué porcentaje mínimo de representación de cada sexo suele fijarse en los órganos colegiados de la UMA como objetivo de composición equilibrada en aplicación del Plan de Igualdad?",
+    "opciones": [
+      "Al menos un 30%",
+      "Al menos un 40%",
+      "Exactamente el 50%",
+      "No se especifica porcentaje"
+    ],
+    "correcta": 1,
+    "explicacion": "Se establece el principio de composición equilibrada entendiendo como tal aquélla en la que cada sexo esté representado al menos en un 40%."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "En el marco del Plan de Igualdad de la UMA, ¿a qué órgano corresponde la recepción formal de las denuncias o solicitudes de activación del protocolo frente al acoso sexual y por razón de sexo?",
+    "opciones": [
+      "A la Unidad de Igualdad",
+      "Al Defensor de la Universidad",
+      "Al Consejo Social",
+      "A la Secretaría General"
+    ],
+    "correcta": 0,
+    "explicacion": "La Unidad de Igualdad de la Universidad de Málaga actúa como cauce inicial y receptor especializado para la gestión y tramitación de los protocolos de acoso."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "Conforme a la normativa sobre planes de igualdad en las administraciones públicas y universidades, la elaboración del diagnóstico previo requiere necesariamente:",
+    "opciones": [
+      "La aprobación previa por el Ministerio de Universidades",
+      "La negociación y participación de la representación legal de las personas trabajadoras",
+      "Un informe favorable del Tribunal de Cuentas",
+      "La ratificación por referendum universitario"
+    ],
+    "correcta": 1,
+    "explicacion": "La fase de diagnóstico y diseño del Plan de Igualdad exige inexcusablemente la participación y negociación con la representación legal de los trabajadores (sindicatos) en la UMA."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Qué norma y artículo establece la obligación de las universidades andaluzas de elaborar y aprobar un Plan de Igualdad y prevención de la discriminación?",
+    "opciones": [
+      "Artículo 46.1 de la Ley Orgánica 3/2007",
+      "Artículo 20 de la Ley 12/2007, de 26 de noviembre",
+      "Artículo 2 del Real Decreto 901/2020, de 13 de octubre",
+      "Artículo 8 del Real Decreto 901/2020, de 13 de octubre"
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, determina que las universidades andaluzas han de elaborar y aprobar un Plan de Igualdad y prevención de la discriminación (art. 20)."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "Según el Real Decreto 901/2020, ¿a partir de qué número de personas trabajadoras las empresas están obligadas a elaborar un plan de igualdad?",
+    "opciones": [
+      "A partir de 250 personas trabajadoras",
+      "A partir de 100 personas trabajadoras",
+      "A partir de cincuenta o más personas trabajadoras",
+      "A partir de cien o más personas trabajadoras"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 2 del RD 901/2020 establece que en el caso de empresas de cincuenta o más personas trabajadoras, las medidas de igualdad deberán dirigirse a la elaboración y aplicación de un plan de igualdad."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Qué consideración recibe el diagnóstico de situación en materia de igualdad de género dentro del proceso de elaboración de un plan de igualdad?",
+    "opciones": [
+      "Es una fase posterior y complementaria",
+      "Es el paso previo y constituye la base para el mismo, siendo la PRIMERA FASE",
+      "Es un informe potestativo que solo se realiza si lo solicita la comisión paritaria",
+      "Es un requisito exclusivo para empresas de más de 250 trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "El paso previo a la elaboración de un Plan de Igualdad es el diagnóstico en materia de igualdad de género y constituye la base para el mismo. El artículo 7 del Real Decreto 901/2020 establece que este diagnóstico es la PRIMERA FASE de elaboración."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "De acuerdo con el Real Decreto 901/2020, ¿cuál es el límite máximo de la vigencia o duración de los planes de igualdad?",
+    "opciones": [
+      "No podrá ser superior a un año",
+      "No podrá ser superior a tres años",
+      "No podrá ser superior a cuatro años",
+      "No podrá ser superior a cinco años"
+    ],
+    "correcta": 2,
+    "explicacion": "El periodo de VIGENCIA o duración de los planes de igualdad, que será determinado por las partes negociadoras, no podrá ser superior a cuatro años."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "En relación con el seguimiento y evaluación de los planes de igualdad, ¿con qué periodicidad mínima se debe realizar, además de cuando lo acuerde la comisión?",
+    "opciones": [
+      "Al menos una evaluación trimestral y otra anual",
+      "Al menos una evaluación intermedia y otra final",
+      "Únicamente al finalizar la vigencia del plan",
+      "Al menos una evaluación mensual"
+    ],
+    "correcta": 1,
+    "explicacion": "El texto especifica: 'No obstante, se realizará al menos una evaluación intermedia y otra final, así como cuando sea acordado por la comisión de seguimiento'."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Cuándo fue aprobado el IV Plan de Igualdad de Género de la Universidad de Málaga y para qué periodo?",
+    "opciones": [
+      "En Consejo de Gobierno de 7 de marzo de 2023, para el cuatrienio 2023-2026",
+      "En Consejo de Gobierno de 7 de marzo de 2019, para el cuatrienio 2019-2022",
+      "En Consejo de Gobierno de 22 de marzo de 2007, para el periodo 2007-2010",
+      "En Consejo de Gobierno de 13 de octubre de 2020, para el periodo 2020-2024"
+    ],
+    "correcta": 0,
+    "explicacion": "El IV Plan de Igualdad de Género de la Universidad de Málaga ha sido aprobado para el cuatrienio 2023-2026 en sesión de Consejo de Gobierno de 7 de marzo de 2023."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Cuántos Ejes y medidas estructuran el IV Plan de Igualdad de Género de la Universidad de Málaga tras la corrección de errores?",
+    "opciones": [
+      "8 Ejes y 50 medidas",
+      "9 Ejes y 77 medidas",
+      "10 Ejes y 85 medidas",
+      "9 Ejes y 65 medidas"
+    ],
+    "correcta": 1,
+    "explicacion": "El IV Plan de Igualdad de la UMA 'se estructura en 9 Ejes y 77 Medidas. OJO TRAS CORRECCIÓN DE ERRORES SON 77 MEDIDAS'."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "Señale cuál de las siguientes materias NO se menciona expresamente en el texto como contenido obligatorio al que deba referirse el diagnóstico de situación:",
+    "opciones": [
+      "Proceso de selección y contratación",
+      "Auditoría salarial entre mujeres y hombres",
+      "Infrarrepresentación femenina",
+      "Plan de internacionalización y movilidad estudiantil"
+    ],
+    "correcta": 3,
+    "explicacion": "El texto enumera las materias del diagnóstico: selección y contratación, clasificación profesional, formación, promoción profesional, condiciones de trabajo (auditoría salarial), ejercicio corresponsable, infrarrepresentación femenina, retribuciones y prevención del acoso. La internacionalización no figura en dicho listado."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "¿Cómo debe estar compuesta la comisión u órgano concreto de vigilancia y seguimiento del plan de igualdad según el texto?",
+    "opciones": [
+      "Designada unilateralmente por la empresa o dirección",
+      "De forma paritaria por la representación de la empresa y de las personas trabajadoras, con composición equilibrada en la medida de lo posible",
+      "Exclusivamente por expertos externos en materia de género",
+      "Designada por el Consejo Social de la Universidad exclusivamente"
+    ],
+    "correcta": 1,
+    "explicacion": "El texto indica que en la comisión deberán participar 'de forma paritaria la representación de la empresa y de las personas trabajadoras, y que, en la medida de lo posible, tendrá una composición equilibrada entre mujeres y hombres'."
+  },
+  {
+    "tema": "Planes de Igualdad UMA",
+    "pregunta": "Según el desglose del IV Plan de Igualdad de la UMA, ¿a qué ámbito corresponde específicamente el 'Eje 7'?",
+    "opciones": [
+      "Docencia",
+      "Investigación",
+      "Violencia de género",
+      "Formación"
+    ],
+    "correcta": 2,
+    "explicacion": "Los ejes contemplados en el IV Plan de Igualdad de la UMA incluyen el Eje 7: Violencia de género (siendo el Eje 3 la Docencia, el Eje 4 la Investigación y el Eje 8 la Formación)."
+  }
+]

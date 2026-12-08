@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plataforma de Oposiciones UMA - Premium CRUD Panel</title>
+    <style>
+        :root { 
+            --primary: #005A9C; 
+            --primary-dark: #00447C;
+            --accent: #00A859; 
+            --accent-fail: #D9534F;
+            --bg: #F0F4F8; 
+            --card: #FFFFFF; 
+            --text: #2C3E50; 
+            --text-muted: #7F8C8D;
+            --radius: 10px;
+            --shadow: 0 8px 30px rgba(0,0,0,0.05);
+        }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: var(--card); padding: 35px; border-radius: 16px; box-shadow: var(--shadow); }
+        h1 { color: var(--primary); text-align: center; margin-top: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+        .screen { display: none; } .screen.active { display: block; }
+        
+        /* PANELES Y TARJETAS STILO MELUDUS */
+        .form-group { margin-bottom: 25px; }
+        label { display: block; font-weight: 700; margin-bottom: 10px; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px; }
+        input[type="text"], select { width: 100%; padding: 14px; border: 2px solid #E2E8F0; border-radius: var(--radius); box-sizing: border-box; font-size: 16px; transition: all 0.3s ease; }
+        input[type="text"]:focus, select:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(0,90,156,0.15); }
+        
+        .btn { background: var(--primary); color: white; border: none; padding: 16px 30px; font-size: 16px; font-weight: bold; border-radius: var(--radius); cursor: pointer; width: 100%; transition: all 0.2s ease; display: inline-flex; justify-content: center; align-items: center; gap: 10px; }
+        .btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+        .btn-accent { background: #718096; } .btn-accent:hover { background: #4A5568; }
+        
+        .theme-grid { max-height: 220px; overflow-y: auto; border: 2px solid #E2E8F0; padding: 15px; border-radius: var(--radius); background: #F8FAFC; }
+        .theme-item { display: flex; align-items: center; padding: 8px; border-radius: 6px; transition: background 0.2s; margin-bottom: 4px; }
+        .theme-item:hover { background: #EDF2F7; }
+        .theme-item input { margin-right: 14px; transform: scale(1.3); cursor: pointer; }
+        
+        /* CONTROLES DE EXAMEN ACTIVO */
+        .dashboard-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; gap: 10px; flex-wrap: wrap; }
+        .stat-box { background: #F8FAFC; border: 1px solid #E2E8F0; padding: 10px 15px; border-radius: 8px; font-weight: bold; font-size: 14px; text-align: center; min-width: 100px; }
+        .timer-bar { background: #1A202C; color: #FFF; font-family: monospace; font-size: 18px; }
+        
+        .option-card { background: #F8FAFC; border: 2px solid #E2E8F0; padding: 18px; border-radius: var(--radius); margin-bottom: 14px; cursor: pointer; transition: all 0.2s ease; font-size: 16px; line-height: 1.5; position: relative; }
+        .option-card:hover { border-color: var(--primary); background: #F0F7FF; }
+        
+        /* COLORES DE CORRECCIÓN IN SITU */
+        .option-card.correct { border-color: var(--accent) !important; background: #E6FFFA !important; color: #234E52 !important; font-weight: bold; }
+        .option-card.incorrect { border-color: var(--accent-fail) !important; background: #FFF5F5 !important; color: #742A2A !important; }
+        
+        /* CUADRO DE JUSTIFICACIÓN OFICIAL */
+        .justification-box { background: #EBF8FF; border-left: 5px solid #3182CE; padding: 20px; border-radius: 4px; margin-top: 20px; display: none; animation: fadeIn 0.3s ease; }
+        
+        /* CUADRO HISTORIAL CRUD */
+        .history-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 14px; }
+        .history-table th { background: #EDF2F7; padding: 12px; text-align: left; font-weight: 700; }
+        .history-table td { padding: 12px; border-bottom: 1px solid #E2E8F0; }
+        
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- PANTALLA 1: CONFIGURACIÓN PREMIUM -->
+    <div id="setup-screen" class="screen active">
+        <h1>🎓 Academia UMA: Panel de Test Profesional</h1>
+        
+        <div class="form-group">
+            <label>📁 Selecciona los Temas Oficiales (Conexión Directa MySQL):</label>
+            <div id="theme-selector-container" class="theme-grid">Cargando base de datos relacional...</div>
+        </div>
+
+        <div class="form-group" style="background: #EDF2F7; padding: 20px; border-radius: var(--radius);">
+            <label>🔍 Filtro Avanzado de Precisión (Soporta comas pegadas):</label>
+            <input type="text" id="filter-input" placeholder="Ejemplo: capitulo, 9, art 14">
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;" class="form-group">
+            <div>
+                <label>🔢 Número de Preguntas:</label>
+                <select id="num-questions">
+                    <option value="5">5 Preguntas</option>
+                    <option value="10" selected>10 Preguntas</option>
+                    <option value="20">20 Preguntas</option>
+                    <option value="50">50 Preguntas</option>
+                </select>
+            </div>
+            <div>
+                <label>⚙️ Modalidad de Examen:</label>
+                <select id="exam-mode-select">
+                    <option value="normal">Simulación Completa</option>
+                    <option value="fallos">Repasar Sólo mis Errores</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="btn" onclick="iniciarTestMySQL()">🚀 Generar Test de Competición</button>
+        
+        <!-- SECCIÓN DE HISTORIAL CRUD DIRECTO ABAJO -->
+        <div class="form-group" style="margin-top: 40px;">
+            <label>📊 Historial Reciente de Notas (CRUD MySQL Read):</label>
+            <div style="max-height: 200px; overflow-y: auto;">
+                <table class="history-table" id="history-rows-container">
+                    <thead>
+                        <tr><th>Fecha</th><th>Preguntas</th><th>Aciertos</th><th>Fallos</th><th>Nota UMA (-0.33)</th></tr>
+                    </thead>
+                    <tbody><tr><td colspan="5" style="text-align:center;color:gray;">Cargando historial de tu PC...</td></tr></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- PANTALLA 2: EXAMEN ACTIVO ESTILO OPOSITATEST -->
+    <div id="quiz-screen" class="screen">
+        <div class="dashboard-header">
+            <div class="stat-box timer-bar" id="global-timer">00:00</div>
+            <div class="stat-box" style="color:var(--accent);" id="counter-correct">Aciertos: 0</div>
+            <div class="stat-box" style="color:var(--accent-fail);" id="counter-incorrect">Fallos: 0</div>
+            <div class="stat-box" style="color:var(--primary);" id="counter-progress">Pregunta 1/10</div>
+        </div>
+        
+        <div id="question-header-badge" class="badge">Cargando...</div>
+        <h3 id="question-text-container" style="line-height:1.6; font-size: 18px; margin-top: 5px;">Enunciado</h3>
+        
+        <div id="options-list-container"></div>
+        
+        <!-- RETROALIMENTACIÓN IN SITU -->
+        <div class="justification-box" id="justification-panel">
+            <strong style="color:#2B6CB0; display:block; margin-bottom:8px;">⚖️ Justificación Jurídica Oficial:</strong>
+            <span id="justification-text-content">Cargando artículo...</span>
+        </div>
+        
+        <div style="margin-top: 25px; display: none;" id="next-action-btn-container">
+            <button class="btn btn-accent" onclick="pasarASiguientePregunta()">Siguiente Pregunta ➔</button>
+        </div>
+    </div>
+</div>
+<script>
+    let poolPreguntas = [];
+    let indiceActual = 0;
+    let totalSegundos = 0;
+    let intervaloReloj;
+    let respuestasGuardar = [];
+    
+    // Contadores en tiempo real avanzados de competición
+    let totalAciertos = 0;
+    let totalFallos = 0;
+    let totalNoContestadas = 0;
+    let haRespondidoPreguntaActual = false;
+
+    // Carga inicial automatizada al abrir el simulador en el navegador
+    window.onload = function() {
+        cargarTemasDesdeMySQL();
+        cargarHistorialDesdeMySQL();
+    };
+
+    function cargarTemasDesdeMySQL() {
+        fetch('http://localhost:3000/api/temas')
+            .then(res => res.json())
+            .then(data => {
+                let html = '';
+                if (!data || data.length === 0) {
+                    html = '<span style="color:orange;">⚠️ Conexión establecida pero no hay temas cargados en MySQL.</span>';
+                } else {
+                    data.forEach(t => {
+                        html += `<div class="theme-item"><input type="checkbox" class="theme-chk" value="${t.id}"> <span>${t.nombre}</span></div>`;
+                    });
+                }
+                document.getElementById('theme-selector-container').innerHTML = html;
+            }).catch(() => {
+                document.getElementById('theme-selector-container').innerHTML = '<span style="color:red;">❌ Error: El servidor Node.js no responde en el puerto 3000.</span>';
+            });
+    }
+
+    function cargarHistorialDesdeMySQL() {
+        fetch('http://localhost:3000/api/historial')
+            .then(res => res.json())
+            .then(data => {
+                let html = '';
+                if (!data || data.length === 0) {
+                    html = '<tr><td colspan="5" style="text-align:center;color:gray;">Aún no has realizado ninguna simulación. ¡Historial vacío!</td></tr>';
+                } else {
+                    data.forEach(row => {
+                        let fechaFormateada = new Date(row.fecha_realizacion).toLocaleString('es-ES', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' });
+                        let colorNota = parseFloat(row.nota_final) >= 5.0 ? 'color:var(--accent);font-weight:bold;' : 'color:var(--accent-fail);font-weight:bold;';
+                        html += `<tr>
+                            <td>${fechaFormateada}</td>
+                            <td>${row.total_preguntas}</td>
+                            <td style="color:var(--accent); font-weight:bold;">${row.aciertos}</td>
+                            <td style="color:var(--accent-fail); font-weight:bold;">${row.fallos}</td>
+                            <td style="${colorNota}">${row.nota_final} / 10</td>
+                        </tr>`;
+                    });
+                }
+                document.getElementById('history-rows-container').querySelector('tbody').innerHTML = html;
+            }).catch(() => {
+                document.getElementById('history-rows-container').querySelector('tbody').innerHTML = '<tr><td colspan="5" style="color:red;text-align:center;">Error al leer el historial relacional.</td></tr>';
+            });
+    }
+    function iniciarTestMySQL() {
+        const modo = document.getElementById('exam-mode-select').value;
+        const limite = document.getElementById('num-questions').value;
+        const filtro = document.getElementById('filter-input').value;
+
+        let url = 'http://localhost:3000/api/test/generar';
+        let bodyPayload = { limite, filtro, temasIds: [] };
+
+        if (modo === 'fallos') {
+            url = 'http://localhost:3000/api/test/fallos';
+        } else {
+            const chks = document.querySelectorAll('.theme-chk:checked');
+            chks.forEach(c => bodyPayload.temasIds.push(parseInt(c.value)));
+        }
+
+        let fetchOptions = modo === 'fallos' ? { method: 'GET' } : {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(bodyPayload)
+        };
+
+        fetch(url, fetchOptions)
+            .then(res => res.json())
+            .then(preguntas => {
+                if (!preguntas || preguntas.length === 0) {
+                    alert("⚠️ Ninguna pregunta cumple con los criterios de filtrado seleccionados en MySQL.");
+                    return;
+                }
+                poolPreguntas = preguntas;
+                indiceActual = 0; respuestasGuardar = [];
+                totalAciertos = 0; totalFallos = 0; totalNoContestadas = 0; totalSegundos = 0;
+                
+                document.getElementById('setup-screen').classList.remove('active');
+                document.getElementById('quiz-screen').classList.add('active');
+                
+                actualizarMarcadoresVisuales();
+
+                clearInterval(intervaloReloj);
+                intervaloReloj = setInterval(() => {
+                    totalSegundos++;
+                    let m = String(Math.floor(totalSegundos / 60)).padStart(2, '0');
+                    let s = String(totalSegundos % 60).padStart(2, '0');
+                    document.getElementById('global-timer').innerText = `${m}:${s}`;
+                }, 1000);
+
+                desplegarPregunta();
+            }).catch(() => {
+                alert("Error crítico al comunicarse con el servidor Node.js.");
+            });
+    }
+
+    function actualizarMarcadoresVisuales() {
+        document.getElementById('counter-correct').innerText = `Aciertos: ${totalAciertos}`;
+        document.getElementById('counter-incorrect').innerText = `Fallos: ${totalFallos}`;
+        document.getElementById('counter-progress').innerText = `Pregunta ${indiceActual + 1}/${poolPreguntas.length}`;
+    }
+
+    function desplegarPregunta() {
+        if (indiceActual >= poolPreguntas.length) {
+            finalizarYGuardarTest();
+            return;
+        }
+
+        haRespondidoPreguntaActual = false;
+        document.getElementById('justification-panel').style.display = 'none';
+        document.getElementById('next-action-btn-container').style.display = 'none';
+        actualizarMarcadoresVisuales();
+
+        let q = poolPreguntas[indiceActual];
+        document.getElementById('question-header-badge').innerText = (q.nombre_tema || "Materia de Examen").toUpperCase();
+        document.getElementById('question-text-container').innerText = q.enunciado;
+        
+        let opcionesBase = [
+            { text: q.opcion_a, code: 'A', isCorrect: true },
+            { text: q.opcion_b, code: 'B', isCorrect: false },
+            { text: q.opcion_c, code: 'C', isCorrect: false },
+            { text: q.opcion_d, code: 'D', isCorrect: false }
+        ].sort(() => Math.random() - 0.5);
+
+        let htmlOpts = '';
+        opcionesBase.forEach((o, index) => {
+            htmlOpts += `<div class="option-card" data-code="${o.code}" data-correct="${o.isCorrect}" onclick="verificarRespuestaPremium(this)">
+                <strong>${String.fromCharCode(97 + index)})</strong> ${o.text}
+            </div>`;
+        });
+        
+        htmlOpts += `<div class="option-card" style="background:#FFF5F5; border-color:#FED7D7; font-weight:500;" onclick="omitirPreguntaPremium()">
+            👉 Dejar esta pregunta "No Contestada" (No penaliza)
+        </div>`;
+        
+        document.getElementById('options-list-container').innerHTML = htmlOpts;
+    }
+
+    function verificarRespuestaPremium(elementoClicado) {
+        if (haRespondidoPreguntaActual) return;
+        haRespondidoPreguntaActual = true;
+
+        let q = poolPreguntas[indiceActual];
+        let esCorrecta = elementoClicado.getAttribute('data-correct') === 'true';
+        let codigoUsuario = elementoClicado.getAttribute('data-code');
+
+        let todasLasOpciones = document.getElementById('options-list-container').querySelectorAll('.option-card');
+        todasLasOpciones.forEach(opt => {
+            if (opt.getAttribute('data-correct') === 'true') {
+                opt.classList.add('correct');
+            }
+        });
+
+        if (esCorrecta) {
+            totalAciertos++;
+        } else {
+            totalFallos++;
+            elementoClicado.classList.add('incorrect');
+        }
+
+        respuestasGuardar.push({
+            pregunta_id: q.id,
+            respuesta_usuario: codigoUsuario,
+            es_correcta: esCorrecta ? 1 : 0
+        });
+
+        document.getElementById('justification-text-content').innerText = q.justification || "Verificado según el articulado del programa oficial de la Universidad de Málaga.";
+        document.getElementById('justification-panel').style.display = 'block';
+        document.getElementById('next-action-btn-container').style.display = 'block';
+        actualizarMarcadoresVisuales();
+    }
+
+    function omitirPreguntaPremium() {
+        if (haRespondidoPreguntaActual) return;
+        haRespondidoPreguntaActual = true;
+
+        let q = poolPreguntas[indiceActual];
+        totalNoContestadas++;
+
+        let todasLasOpciones = document.getElementById('options-list-container').querySelectorAll('.option-card');
+        todasLasOpciones.forEach(opt => {
+            if (opt.getAttribute('data-correct') === 'true') {
+                opt.classList.add('correct');
+            }
+        });
+
+        respuestasGuardar.push({
+            pregunta_id: q.id,
+            respuesta_usuario: 'N',
+            es_correcta: 0
+        });
+
+        document.getElementById('justification-text-content').innerText = q.justification || "Pregunta omitida. Referencia: Temario Oficial de Administrativos UMA.";
+        document.getElementById('justification-panel').style.display = 'block';
+        document.getElementById('next-action-btn-container').style.display = 'block';
+    }
+
+    function pasarASiguientePregunta() {
+        indiceActual++;
+        desplegarPregunta();
+    }
+
+    function finalizarYGuardarTest() {
+        clearInterval(intervaloReloj);
+        
+        let penalizacion = totalFallos / 3;
+        let notaCalculada = ((totalAciertos - penalizacion) / poolPreguntas.length) * 10;
+        let notaFinal = Math.max(0, notaCalculada).toFixed(2);
+
+        let payloadFinal = {
+            total_preguntas: poolPreguntas.length,
+            aciertos: totalAciertos,
+            fallos: totalFallos,
+            no_contestadas: totalNoContestadas,
+            nota_final: parseFloat(notaFinal),
+            tiempo_empleado_segundos: totalSegundos,
+            detalles: respuestasGuardar
+        };
+
+        fetch('http://localhost:3000/api/test/guardar', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payloadFinal)
+        }).then(res => res.json())
+          .then(() => {
+              alert(`🏆 ¡Examen finalizado!\n\nNota Oficial UMA: ${notaFinal} / 10.00\nAciertos: ${totalAciertos}\nFallos: ${totalFallos}\n\nLos resultados se han guardado con éxito en tu base de datos.`);
+              document.getElementById('quiz-screen').classList.remove('active');
+              document.getElementById('setup-screen').classList.add('active');
+              
+              cargarHistorialDesdeMySQL();
+          }).catch(() => {
+              alert("El simulacro ha terminado pero no se pudo conectar con MySQL para guardar la nota.");
+          });
+    }
+        function cargarHistorialDesdeMySQL() {
+        fetch('http://localhost:3000/api/historial')
+            .then(res => res.json())
+            .then(data => {
+                let html = '';
+                if (!data || data.length === 0) {
+                    html = '<tr><td colspan="5" style="text-align:center;color:gray;">Aún no has realizado ninguna simulación. ¡Historial vacío!</td></tr>';
+                } else {
+                    data.forEach(row => {
+                        let fechaFormateada = new Date(row.fecha_realizacion).toLocaleString('es-ES', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' });
+                        let colorNota = parseFloat(row.nota_final) >= 5.0 ? 'color:var(--accent);font-weight:bold;' : 'color:var(--accent-fail);font-weight:bold;';
+                        
+                        // Añadimos cursor pointer, id relacional y evento onclick interactivo por fila
+                        html += `<tr onclick="cargarRepasoTestPorId(${row.id})" style="cursor:pointer; transition: background 0.2s;" onmouseover="this.style.background='#F0F4F8'" onmouseout="this.style.background='transparent'">
+                            <td>📅 ${fechaFormateada}</td>
+                            <td>${row.total_preguntas}</td>
+                            <td style="color:var(--accent); font-weight:bold;">${row.aciertos}</td>
+                            <td style="color:var(--accent-fail); font-weight:bold;">${row.fallos}</td>
+                            <td style="${colorNota}">${row.nota_final} / 10</td>
+                        </tr>`;
+                    });
+                }
+                document.getElementById('history-rows-container').querySelector('tbody').innerHTML = html;
+            }).catch(() => {
+                document.getElementById('history-rows-container').querySelector('tbody').innerHTML = '<tr><td colspan="5" style="color:red;text-align:center;">Error al leer el historial relacional.</td></tr>';
+            });
+    }
+
+    // NUEVA FUNCIÓN INTERACTIVA DE CARGA DE EXAMEN POR HISTORIAL
+    function cargarRepasoTestPorId(testId) {
+        fetch(`http://localhost:3000/api/historial/${testId}`)
+            .then(res => res.json())
+            .then(preguntas => {
+                if (!preguntas || preguntas.length === 0) {
+                    alert("🎉 ¡En este examen obtuviste un 100% de aciertos! No quedan fallos pendientes que repasar.");
+                    return;
+                }
+                
+                if (confirm(`¿Deseas iniciar un test de repaso exclusivo con los ${preguntas.length} fallos cometidos en este examen del historial?`)) {
+                    poolPreguntas = preguntas;
+                    indiceActual = 0; respuestasGuardar = [];
+                    totalAciertos = 0; totalFallos = 0; totalNoContestadas = 0; totalSegundos = 0;
+                    
+                    document.getElementById('setup-screen').classList.remove('active');
+                    document.getElementById('quiz-screen').classList.add('active');
+                    
+                    actualizarMarcadoresVisuales();
+
+                    clearInterval(intervaloReloj);
+                    intervaloReloj = setInterval(() => {
+                        totalSegundos++;
+                        let m = String(Math.floor(totalSegundos / 60)).padStart(2, '0');
+                        let s = String(totalSegundos % 60).padStart(2, '0');
+                        document.getElementById('global-timer').innerText = `${m}:${s}`;
+                    }, 1000);
+
+                    desplegarPregunta();
+                }
+            }).catch(() => {
+                alert("Error al intentar recuperar los fallos del test seleccionado desde la base de datos.");
+            });
+    }
+// cambios
+
+</script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+[
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "¿Qué artículo del índice de la Ley 39/2015 regula específicamente el 'Ámbito subjetivo de aplicación'?",
+    "opciones": [
+      "Artículo 1",
+      "Artículo 2",
+      "Artículo 3",
+      "Artículo 4"
+    ],
+    "correcta": 1,
+    "explicacion": "Según el índice de la Ley 39/2015, el Artículo 2 se corresponde con el 'Ámbito subjetivo de aplicación'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el índice de la Ley 39/2015, ¿cómo se titula el Capítulo II del Título I?",
+    "opciones": [
+      "La capacidad de obrar y el concepto de interesado",
+      "Representación y apoderamientos",
+      "Identificación y firma de los interesados en el procedimiento administrativo",
+      "Sistemas de identificación y firma admitidos"
+    ],
+    "correcta": 2,
+    "explicacion": "El índice oficial de la Ley 39/2015 detalla que el Capítulo II del Título I se denomina 'Identificación y firma de los interesados en el procedimiento administrativo'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el índice de la Ley 39/2015, ¿qué materia regula el Artículo 21?",
+    "opciones": [
+      "Responsabilidad de la tramitación",
+      "Obligación de resolver",
+      "Suspensión del plazo máximo para resolver",
+      "Ampliación del plazo máximo para resolver y notificar"
+    ],
+    "correcta": 1,
+    "explicacion": "El Artículo 21 del índice de la ley está dedicado a la 'Obligación de resolver'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Dentro del Título II de la Ley 39/2015, ¿qué artículo regula el 'Cómputo de plazos en los registros'?",
+    "opciones": [
+      "Artículo 29",
+      "Artículo 30",
+      "Artículo 31",
+      "Artículo 32"
+    ],
+    "correcta": 2,
+    "explicacion": "El Capítulo II de Términos y plazos incluye el Artículo 31 bajo el epígrafe 'Cómputo de plazos en los registros'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el índice de la Ley 39/2015, ¿qué Título se dedica a 'De los actos administrativos'?",
+    "opciones": [
+      "Título II",
+      "Título III",
+      "Título IV",
+      "Título V"
+    ],
+    "correcta": 1,
+    "explicacion": "El Título III del texto legislativo abarca 'De los actos administrativos'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el índice, ¿qué regula el Artículo 44 de la Ley 39/2015 dentro del Título III?",
+    "opciones": [
+      "Notificación infructuosa",
+      "Publicación",
+      "Indicación de notificaciones y publicaciones",
+      "Práctica de las notificaciones a través de medios electrónicos"
+    ],
+    "correcta": 0,
+    "explicacion": "El Artículo 44 del Título III se titula expresamente 'Notificación infructuosa'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el índice de la Ley 39/2015, ¿cómo se denomina el Capítulo III del Título III?",
+    "opciones": [
+      "Requisitos de los actos administrativos",
+      "Eficacia de los actos",
+      "Nulidad y anulabilidad",
+      "Revisión de oficio"
+    ],
+    "correcta": 2,
+    "explicacion": "El Capítulo III del Título III lleva por rúbrica 'Nulidad y anulabilidad'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Dentro del Título IV, el Capítulo II está dedicado a la 'Iniciación del procedimiento'. ¿Qué sección agrupa los artículos del 58 al 65?",
+    "opciones": [
+      "Sección 1.ª Disposiciones generales",
+      "Sección 2.ª Iniciación del procedimiento de oficio por la administración",
+      "Sección 3.ª Inicio del procedimiento a solicitud del interesado",
+      "Sección 4.ª Participación de los interesados"
+    ],
+    "correcta": 1,
+    "explicacion": "La Sección 2.ª del Capítulo II del Título IV comprende los artículos 58 a 65 bajo el título 'Iniciación del procedimiento de oficio por la administración'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el índice de la Ley 39/2015, ¿qué artículo regula el 'Trámite de audiencia'?",
+    "opciones": [
+      "Artículo 80",
+      "Artículo 81",
+      "Artículo 82",
+      "Artículo 83"
+    ],
+    "correcta": 2,
+    "explicacion": "El Artículo 82, situado en la Sección 4.ª (Participación de los interesados) del Capítulo IV, regula el 'Trámite de audiencia'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el índice de la Ley 39/2015, ¿qué artículo aborda la 'Competencia para la resolución de los procedimientos de responsabilidad patrimonial'?",
+    "opciones": [
+      "Artículo 90",
+      "Artículo 91",
+      "Artículo 92",
+      "Artículo 93"
+    ],
+    "correcta": 2,
+    "explicacion": "El Artículo 92 se encuadra en la Sección 2.ª (Resolución) y regula la 'Competencia para la resolución de los procedimientos de responsabilidad patrimonial'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "¿Qué capítulo de la Ley 39/2015 regula los medios de ejecución forzosa y sus modalidades?",
+    "opciones": [
+      "Capítulo V del Título IV",
+      "Capítulo VI del Título IV",
+      "Capítulo VII del Título IV",
+      "Capítulo I del Título V"
+    ],
+    "correcta": 2,
+    "explicacion": "El Capítulo VII del Título IV está dedicado a la 'Ejecución', conteniendo artículos sobre los medios de ejecución forzosa."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el índice de la Ley 39/2015, ¿qué artículo regula la 'Revocación de actos y rectificación de errores'?",
+    "opciones": [
+      "Artículo 107",
+      "Artículo 108",
+      "Artículo 109",
+      "Artículo 110"
+    ],
+    "correcta": 2,
+    "explicacion": "El Artículo 109, dentro del Capítulo I del Título V (Revisión de oficio), regula la 'Revocación de actos y rectificación de errores'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el Título V de la Ley 39/2015, ¿cómo se divide el Capítulo II?",
+    "opciones": [
+      "En cuatro secciones: Principios generales, Recurso de alzada, Recurso potestativo de reposición y Recurso extraordinario de revisión",
+      "En dos secciones: Recursos ordinarios y Recursos extraordinarios",
+      "En tres secciones: Alzada, Reposición y Revisión",
+      "No se divide en secciones"
+    ],
+    "correcta": 0,
+    "explicacion": "El Capítulo II de Recursos administrativos se divide en cuatro secciones: Principios generales, Recurso de alzada, Recurso potestativo de reposición y Recurso extraordinario de revisión."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el Título VI de la Ley 39/2015, ¿qué artículo regula los 'Principios de buena regulación'?",
+    "opciones": [
+      "Artículo 128",
+      "Artículo 129",
+      "Artículo 130",
+      "Artículo 131"
+    ],
+    "correcta": 1,
+    "explicacion": "El Artículo 129 del Título VI está dedicado íntegramente a los 'Principios de buena regulación'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según la exposición de motivos de la Ley 39/2015, ¿qué artículo de la Constitución Española atribuye al Estado la competencia exclusiva para regular el procedimiento administrativo común?",
+    "opciones": [
+      "Artículo 103.1",
+      "Artículo 105",
+      "Artículo 149.1.18.ª",
+      "Artículo 103.3"
+    ],
+    "correcta": 2,
+    "explicacion": "El apartado II de la exposición de motivos cita expresamente que 'el artículo 149.1.18.ª de la Constitución Española atribuye al Estado, entre otros aspectos, la competencia para regular el procedimiento administrativo común'."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "¿Qué plazo legal máximo de antelación y trámite se establece para que el órgano estatal competente por motivos de seguridad pública pueda acudir a la vía jurisdiccional, previo informe vinculante, respecto a un sistema de identificación basado en el artículo 9.2.c)?",
+    "opciones": [
+      "Plazo de un mes para acudir a la vía y de cinco días para emitir el informe",
+      "Plazo de dos meses para acudir a la vía y de diez días para emitir el informe",
+      "Plazo de tres meses para acudir a la vía y de quince días para emitir el informe",
+      "Plazo de seis meses para acudir a la vía y de un mes para emitir el informe"
+    ],
+    "correcta": 1,
+    "explicacion": "De forma previa a la eficacia jurídica del sistema, habrán de transcurrir dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 9.3 de la Ley 39/2015, ¿dónde deben situarse obligatoriamente los recursos técnicos necesarios para los sistemas del apartado 2.c) cuando se trate de categorías especiales de datos del artículo 9 del Reglamento (UE) 2016/679?",
+    "opciones": [
+      "En cualquier Estado miembro de la Unión Europea",
+      "En territorio español exclusivamente",
+      "En la sede central de la Secretaría General de Administración Digital",
+      "En territorio de la Unión Europea o de la EFTA"
+    ],
+    "correcta": 1,
+    "explicacion": "En relación con los sistemas de identificación previstos en la letra c) del apartado anterior, se establece la obligatoriedad de que los recursos técnicos [...] se encuentren situados en territorio de la Unión Europea, y en caso de tratarse de categorías especiales de datos a los que se refiere el artículo 9 del Reglamento (UE) 2016/679 [...] en territorio español."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 11.2 de la Ley 39/2015, ¿para cuál de los siguientes trámites exigirán las Administraciones Públicas el uso obligatorio de firma?",
+    "opciones": [
+      "Para la simple consulta de expedientes finalizados",
+      "Para formular solicitudes",
+      "Para la aportación de documentos requeridos en un trámite de subsanación ordinario",
+      "Para comparecer presencialmente en las oficinas públicas"
+    ],
+    "correcta": 1,
+    "explicacion": "Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para: a) Formular solicitudes. b) Presentar declaraciones responsables o comunicaciones. c) Interponer recursos. d) Desistir de acciones. e) Renunciar a derechos."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 12.2, si un interesado no dispone de medios electrónicos para identificarse o firmar y lo solicita, ¿quién podrá realizar válidamente dicha actuación en su nombre?",
+    "opciones": [
+      "Cualquier ciudadano mayor de edad mediante apoderamiento apud acta",
+      "Un funcionario público mediante el uso del sistema de firma electrónica del que esté dotado para ello",
+      "Exclusivamente el titular de la unidad administrativa competente para la resolución",
+      "Un notario o registrador de la propiedad colegiado"
+    ],
+    "correcta": 1,
+    "explicacion": "Asimismo, si alguno de estos interesados no dispone de los medios electrónicos necesarios, su identificación o firma electrónica en el procedimiento administrativo podrá ser válidamente realizada por un funcionario público mediante el uso del sistema de firma electrónica del que esté dotado para ello."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "¿Qué sujetos están obligados en todo caso a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite según el artículo 14.2?",
+    "opciones": [
+      "Todas las personas físicas mayores de edad",
+      "Únicamente las personas jurídicas y las entidades sin personalidad jurídica",
+      "Las personas jurídicas, entidades sin personalidad jurídica, profesionales colegiados (para su actividad), representantes de obligados y empleados públicos",
+      "Todos los ciudadanos que superen un determinado nivel de renta económica"
+    ],
+    "correcta": 2,
+    "explicacion": "En todo caso, estarán obligados a relacionarse a través de medios electrónicos... al menos, los siguientes sujetos: a) Las personas jurídicas. b) Las entidades sin personalidad jurídica. c) Quienes ejerzan una actividad profesional... d) Quienes representen a un interesado... e) Los empleados de las Administraciones Públicas..."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 15.1 sobre la lengua de los procedimientos de la Administración General del Estado, si concurrieran varios interesados y existiera discrepancia en cuanto a la lengua cooficial:",
+    "opciones": [
+      "El procedimiento se tramitará en la lengua elegida por el interesado de mayor edad",
+      "El procedimiento se tramitará en castellano, expidiéndose los documentos que requieran los interesados en la lengua elegida por ellos",
+      "Se duplicará todo el expediente oficial en ambas lenguas cooficiales",
+      "El instructor decidirá motivadamente la lengua aplicable"
+    ],
+    "correcta": 1,
+    "explicacion": "Si concurrieran varios interesados en el procedimiento, y existiera discrepancia en cuanto a la lengua, el procedimiento se tramitará en castellano, si bien los documentos o testimonios que requieran los interesados se expedirán en la lengua elegida por los mismos."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 16.4 de la Ley 39/2015, los documentos que los interesados dirijan a los órganos de las Administraciones Públicas NO podrán presentarse en:",
+    "opciones": [
+      "El registro electrónico de la Administración u Organismo al que se dirijan",
+      "Las oficinas de Correos, en la forma reglamentariamente establecida",
+      "Cualquier entidad bancaria colaboradora mediante ingreso en cuenta corriente restringida",
+      "Las representaciones diplomáticas u oficinas consulares de España en el extranjero"
+    ],
+    "correcta": 2,
+    "explicacion": "Los documentos que los interesados dirijan a los órganos de las Administraciones Públicas podrán presentarse: a) En el registro electrónico... b) En las oficinas de Correos... c) En las representaciones diplomáticas u oficinas consulares... d) En las oficinas de asistencia en materia de registros. e) En cualquier otro que establezcan las disposiciones vigentes."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 18.1, ¿qué excepción existe respecto al deber general de colaboración de las personas con la Administración facilitando informes y actos de investigación?",
+    "opciones": [
+      "Que suponga un coste económico superior al 10% de los ingresos anuales del colaborador",
+      "Que la revelación atente contra el honor, la intimidad o suponga comunicar datos confidenciales de terceros por diagnóstico, asesoramiento o defensa profesional",
+      "Que el requirente sea un organismo de ámbito local y no autonómico",
+      "No existe ninguna excepción legal prevista en la Ley 39/2015"
+    ],
+    "correcta": 1,
+    "explicacion": "...salvo que la revelación de la información solicitada por la Administración atentara contra el honor, la intimidad personal o familiar o supusieran la comunicación de datos confidenciales de terceros de los que tengan conocimiento por la prestación de servicios profesionales de diagnóstico, asesoramiento o defensa..."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 19.1 de la Ley 39/2015, ¿cuándo es obligatoria la comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos?",
+    "opciones": [
+      "Siempre que lo requiera formalmente cualquier empleado público",
+      "Cuando así esté previsto en una norma con rango de ley",
+      "Cuando lo determine una Orden Ministerial o un Reglamento ejecutivo",
+      "Nunca es obligatoria, teniendo siempre carácter voluntario"
+    ],
+    "correcta": 1,
+    "explicacion": "La comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos, sólo será obligatoria cuando así esté previsto en una norma con rango de ley."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 21.3 de la Ley 39/2015, ¿cuál es el plazo máximo de resolución y notificación cuando las normas reguladoras de los procedimientos no fijen un plazo específico?",
+    "opciones": [
+      "Diez días hábiles",
+      "Un mes",
+      "Tres meses",
+      "Seis meses"
+    ],
+    "correcta": 2,
+    "explicacion": "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de tres meses."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "En los procedimientos iniciados a solicitud del interesado, ¿desde qué momento exacto se cuenta el plazo máximo para resolver y notificar según el artículo 21.3.b)?",
+    "opciones": [
+      "Desde la fecha del acuerdo de iniciación",
+      "Desde el día siguiente a la presentación en cualquier registro administrativo",
+      "Desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración u Organismo competente para su tramitación",
+      "Desde que el órgano instructor emita la providencia de admisión a trámite"
+    ],
+    "correcta": 2,
+    "explicacion": "En los iniciados a solicitud del interesado, desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración u Organismo competente para su tramitación."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 21.4, cuando la solicitud iniciadora se presenta en el registro, ¿en qué plazo máximo debe dirigirse la comunicación informativa al interesado indicando la fecha de recepción y el plazo máximo?",
+    "opciones": [
+      "Dentro de los cinco días siguientes",
+      "Dentro de los diez días siguientes a la recepción de la solicitud iniciadora en el registro electrónico competente",
+      "En el plazo improrrogable de un mes",
+      "Antes de que finalice la mitad del plazo de resolución"
+    ],
+    "correcta": 1,
+    "explicacion": "...o en la comunicación que se dirigirá al efecto al interesado dentro de los diez días siguientes a la recepción de la solicitud iniciadora del procedimiento en el registro electrónico de la Administración u Organismo competente para su tramitación."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 22.1.d) de la Ley 39/2015, al solicitar informes preceptivos a un órgano de la misma o distinta Administración, ¿cuál es el límite máximo de suspensión del plazo que puede producirse por esta causa?",
+    "opciones": [
+      "No podrá exceder en ningún caso de un mes",
+      "No podrá exceder en ningún caso de dos meses",
+      "No podrá exceder en ningún caso de tres meses",
+      "Podrá suspenderse indefinidamente hasta la recepción efectiva del informe"
+    ],
+    "correcta": 2,
+    "explicacion": "Este plazo de suspensión no podrá exceder en ningún caso de tres meses. En caso de no recibirse el informe en el plazo indicado, proseguirá el procedimiento."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 23.2 de la Ley 39/2015, ¿qué recurso cabe contra el acuerdo que resuelva sobre la ampliación del plazo máximo para resolver y notificar?",
+    "opciones": [
+      "Recurso de alzada ante el superior jerárquico",
+      "Recurso potestativo de reposición",
+      "Recurso contencioso-administrativo directo",
+      "Contra el acuerdo que resuelva sobre la ampliación de plazos no cabrá recurso alguno"
+    ],
+    "correcta": 3,
+    "explicacion": "Contra el acuerdo que resuelva sobre la ampliación de plazos, que deberá ser notificado a los interesados, no cabrá recurso alguno."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 24.1 de la Ley 39/2015, el silencio administrativo tendrá efecto DESESTIMATORIO en los siguientes supuestos:",
+    "opciones": [
+      "En la generalidad de solicitudes de subvenciones públicas ordinarias",
+      "En los procedimientos relativos al ejercicio del derecho de petición del artículo 29 de la Constitución",
+      "En las autorizaciones comerciales de carácter menor no sujetas a derecho de la UE",
+      "En las solicitudes de licencias de obras menores de competencia municipal"
+    ],
+    "correcta": 1,
+    "explicacion": "El silencio tendrá efecto desestimatorio en los procedimientos relativos al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución, aquellos cuya estimación tuviera como consecuencia que se transfirieran al solicitante o a terceros facultades relativas al dominio público o al servicio público..."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 45 de la Ley 39/2015, ¿cuándo es obligatoria la publicación de los actos administrativos surtiendo efectos de notificación?",
+    "opciones": [
+      "Exclusivamente cuando el acto tenga por destinatario a una pluralidad indeterminada de personas.",
+      "Cuando el acto tenga por destinatario a una pluralidad indeterminada de personas o en procedimientos selectivos o de concurrencia competitiva.",
+      "Únicamente en los procedimientos de responsabilidad patrimonial y sancionadores.",
+      "Siempre que lo solicite cualquiera de los interesados en el procedimiento."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 45.1 establece que los actos serán objeto de publicación cuando tengan por destinatario a una pluralidad indeterminada de personas o cuando se trate de actos integrantes de un procedimiento selectivo o de concurrencia competitiva."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 47.1 de la Ley 39/2015, ¿cuál de los siguientes supuestos NO constituye un caso de nulidad de pleno derecho de los actos administrativos?",
+    "opciones": [
+      "Los que lesionen los derechos y libertades susceptibles de amparo constitucional.",
+      "Los dictados por órgano manifiestamente incompetente por razón de la materia o del territorio.",
+      "Los que incurran en cualquier infracción del ordenamiento jurídico, incluida la desviación de poder.",
+      "Los dictados prescindiendo total y absolutamente del procedimiento legalmente establecido."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 48.1 califica como anulables (no nulos) los actos que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 52.3 de la Ley 39/2015, si el vicio de un acto administrativo consistiera en incompetencia no determinante de nulidad, ¿cómo podrá realizarse la convalidación?",
+    "opciones": [
+      "No podrá ser convalidado bajo ningún concepto.",
+      "Por el órgano competente cuando sea superior jerárquico del que dictó el acto viciado.",
+      "Por el mismo órgano que dictó el acto tras la subsanación de sus miembros.",
+      "Por el Ministerio Fiscal previa autorización judicial."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 52.3 dispone que si el vicio consistiera en incompetencia no determinante de nulidad, la convalidación podrá realizarse por el órgano competente cuando sea superior jerárquico del que dictó el acto viciado."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 53.1.e) de la Ley 39/2015, ¿hasta qué momento exacto del procedimiento administrativo pueden formular alegaciones y aportar documentos los interesados?",
+    "opciones": [
+      "Hasta la resolución definitiva del procedimiento.",
+      "En cualquier fase del procedimiento anterior al trámite de audiencia.",
+      "En el plazo improrrogable de diez días desde la iniciación.",
+      "Únicamente durante el período de información pública."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 53.1.e) otorga el derecho a formular alegaciones y aportar documentos en cualquier fase del procedimiento anterior al trámite de audiencia."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 56.2 de la Ley 39/2015, antes de la iniciación del procedimiento administrativo, el órgano competente podrá adoptar medidas provisionales en casos de urgencia inaplazable. ¿En qué plazo máximo deben ser confirmadas, modificadas o levantadas en el acuerdo de iniciación?",
+    "opciones": [
+      "Diez días siguientes a su adopción.",
+      "Quince días siguientes a su adopción.",
+      "Un mes desde su adopción.",
+      "Veinte días desde su adopción."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 56.2 estipula que las medidas provisionales adoptadas antes de la iniciación deberán ser confirmadas, modificadas o levantadas en el acuerdo de iniciación, que deberá efectuarse dentro de los quince días siguientes a su adopción."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 57 de la Ley 39/2015 relativo a la acumulación de procedimientos, ¿qué recurso cabe contra el acuerdo de acumulación?",
+    "opciones": [
+      "Recurso de alzada.",
+      "Recurso potestativo de reposición.",
+      "No procederá recurso alguno.",
+      "Recurso contencioso-administrativo directo."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 57 establece expresamente que contra el acuerdo de acumulación no procederá recurso alguno."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 61.2 de la Ley 39/2015, ¿vincula la petición razonada de otros órganos al órgano competente para iniciar el procedimiento?",
+    "opciones": [
+      "Sí, es de obligatoria incoación en todos los casos.",
+      "No vincula al órgano competente, si bien deberá comunicar los motivos por los que no procede la iniciación.",
+      "Sí, salvo que el órgano superior jerárquico disponga lo contrario en diez días.",
+      "No vincula y la Administración no tiene obligación de motivar su inadmisión."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 61.2 señala que la petición no vincula al órgano competente para iniciar el procedimiento, si bien deberá comunicar al órgano que la hubiera formulado los motivos por los que, en su caso, no procede la iniciación."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 62.4 de la Ley 39/2015, cuando un denunciante haya participado en una infracción con perjuicio al patrimonio público, ¿en qué condición concreta se le eximirá del pago de la multa?",
+    "opciones": [
+      "Siempre que denuncie los hechos antes de transcurrir tres meses desde su comisión.",
+      "Cuando sea el primero en aportar elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción, no se disponga de elementos suficientes y se repare el perjuicio.",
+      "Automáticamente por el mero hecho de presentar la denuncia por escrito firmado.",
+      "Cuando aporte un valor añadido significativo aunque ya se disponga de elementos suficientes."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 62.4 exige que sea el primero en aportar elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción, siempre que no se disponga de elementos suficientes y se repare el perjuicio causado, además de cesar en la participación y no haber destruido pruebas."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 63.3 de la Ley 39/2015, ¿cuándo se pueden iniciar nuevos procedimientos de carácter sancionador por hechos o conductas tipificadas en cuya comisión el infractor persista de forma continuada?",
+    "opciones": [
+      "En cualquier momento que lo estime oportuno el instructor.",
+      "Transcurridos treinta días desde la primera denuncia.",
+      "En tanto no haya recaído una primera resolución sancionadora, con carácter ejecutivo.",
+      "Nunca podrán iniciarse nuevos procedimientos bajo ninguna circunstancia."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 63.3 determina que no se podrán iniciar nuevos procedimientos sancionadores por hechos continuados en tanto no haya recaído una primera resolución sancionadora, con carácter ejecutivo."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 65.2 de la Ley 39/2015, cuando se inicie de oficio un procedimiento de responsabilidad patrimonial, ¿qué plazo se concede a los particulares presuntamente lesionados para aportar alegaciones y proponer pruebas?",
+    "opciones": [
+      "Cinco días improrrogables.",
+      "Diez días.",
+      " quince días hábiles.",
+      "Un mes contado desde la notificación."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 65.2 establece un plazo de diez días para que los particulares presuntamente lesionados aporten alegaciones, documentos o información y propongan pruebas."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 67.1 de la Ley 39/2015, ¿cuándo prescribe con carácter general el derecho a reclamar en los procedimientos de responsabilidad patrimonial?",
+    "opciones": [
+      "A los seis meses de producido el hecho o acto.",
+      "Al año de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo.",
+      "A los cuatro años de producirse el daño, de acuerdo con el régimen de la contratación pública.",
+      "A los dos años de la notificación del acto lesivo."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 67.1 prescribe que el derecho a reclamar prescribirá al año de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 68.2 de la Ley 39/2015 sobre subsanación de solicitudes, ¿hasta qué límite máximo se puede ampliar prudencialmente el plazo de diez días a petición del interesado o iniciativa del órgano?",
+    "opciones": [
+      "Hasta cinco días adicionales.",
+      "Hasta diez días adicionales.",
+      "Hasta un máximo de quince días.",
+      "Hasta duplicar el plazo inicial."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 68.2 indica que el plazo podrá ser ampliado prudencialmente, hasta cinco días, cuando la aportación de los documentos requeridos presente dificultades especiales (excluyendo procedimientos selectivos o de concurrencia competitiva)."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 68.4 de la Ley 39/2015, si un sujeto obligado a relacionarse electrónicamente con la Administración (artículo 14.2 y 14.3) presenta su solicitud presencialmente, ¿qué fecha se considerará de presentación?",
+    "opciones": [
+      "La fecha en la que se entregó originariamente en la oficina de asistencia en materia de registros.",
+      "Aquella en la que haya sido realizada la subsanación mediante su presentación electrónica.",
+      "El día hábil siguiente al registro presencial.",
+      "La fecha que certifique el funcionario receptor del documento físico."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 68.4 señala expresamente que se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación a través de su presentación electrónica."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 69.6 de la Ley 39/2015 sobre declaración responsable y comunicación, ¿cómo se aplica la exigencia de estos documentos para iniciar una misma actividad?",
+    "opciones": [
+      "Será obligatoria la presentación acumulativa de ambas para garantizar la seguridad jurídica.",
+      "Únicamente será exigible, bien una declaración responsable, bien una comunicación, sin que sea posible exigir ambas acumulativamente.",
+      "La Administración elegirá libremente cuál de las dos exige según el sector de actividad.",
+      "El interesado podrá escoger indistintamente presentar ambas de forma simultánea o sucesiva."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 69.6 establece que únicamente será exigible, bien una declaración responsable, bien una comunicación para iniciar una misma actividad u obtener el reconocimiento de un mismo derecho, sin que sea posible la exigencia de ambas acumulativamente."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 70.4 de la Ley 39/2015, ¿cuál de los siguientes elementos NO forma parte del expediente administrativo?",
+    "opciones": [
+      "Los informes preceptivos solicitados antes de la resolución administrativa.",
+      "La información que tenga carácter auxiliar o de apoyo, como notas, borradores u opiniones.",
+      "Las diligencias encaminadas a ejecutar la resolución.",
+      "Los dictámenes que sirven de antecedente y fundamento a la resolución."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 70.4 determina expresamente que no formará parte del expediente la información que tenga carácter auxiliar o de apoyo (notas, borradores, opiniones, resúmenes, comunicaciones internas, etc.), salvo los informes preceptivos y facultativos solicitados antes de la resolución."
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 106.5 de la Ley 39/2015, si un procedimiento de revisión de disposiciones y actos nulos se hubiera iniciado de oficio, ¿qué consecuencia conlleva el transcurso del plazo de seis meses desde su inicio sin haberse dictado resolución?",
+    "opciones": [
+      "Se entenderá desestimado por silencio administrativo.",
+      "Se producirá la caducidad del mismo.",
+      "Se entenderá estimado por silencio administrativo positivo.",
+      "Se prorrogará automáticamente por otros tres meses."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 106.5: 'Cuando el procedimiento se hubiera iniciado de oficio, el transcurso del plazo de seis meses desde su inicio sin dictarse resolución producirá la caducidad del mismo.'"
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 107.2 de la Ley 39/2015, ¿cuál es el plazo máximo, desde que se dictó el acto administrativo, para poder adoptar la declaración de lesividad de actos anulables?",
+    "opciones": [
+      "Tres meses",
+      "Seis meses",
+      "Dos años",
+      "Cuatro años"
+    ],
+    "correcta": 3,
+    "explicacion": "Artículo 107.2: 'La declaración de lesividad no podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto administrativo...'"
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Conforme al artículo 117.3 de la Ley 39/2015, ¿qué efecto se produce si transcurre un mes desde que la solicitud de suspensión de la ejecución ha tenido entrada en el registro electrónico competente sin que el órgano de resolución haya dictado y notificado resolución expresa?",
+    "opciones": [
+      "Se entenderá desestimada la solicitud de suspensión.",
+      "Se entenderá suspendida la ejecución del acto impugnado.",
+      "Se producirá la caducidad del recurso principal.",
+      "Se entenderá estimada la solicitud pero exigiendo caución obligatoria."
+    ],
+    "correcta": 1,
+    "explicacion": "Artículo 117.3: 'La ejecución del acto impugnado se entenderá suspendida si transcurrido un mes desde que la solicitud de suspensión haya tenido entrada en el registro electrónico... el órgano a quien competa resolver el recurso no ha dictado y notificado resolución expresa al respecto.'"
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "Según el artículo 122.2 de la Ley 39/2015, ¿cuál es el plazo máximo para dictar y notificar la resolución de un recurso de alzada?",
+    "opciones": [
+      "Un mes",
+      "Dos meses",
+      "Tres meses",
+      "Seis meses"
+    ],
+    "correcta": 2,
+    "explicacion": "Artículo 122.2: 'El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se podrá entender desestimado el recurso...'"
+  },
+  {
+    "tema": "BOE-A-2015-10565-consolidado",
+    "pregunta": "De acuerdo con el artículo 125.2 de la Ley 39/2015, cuando se interponga un recurso extraordinario de revisión basándose en la existencia de un error de hecho que resulte de los propios documentos incorporados al expediente, ¿cuál es el plazo para su interposición?",
+    "opciones": [
+      "Tres meses desde el conocimiento de los documentos",
+      "Un año desde la notificación",
+      "Cuatro años siguientes a la fecha de la notificación de la resolución impugnada",
+      "Tres meses desde que la sentencia judicial quedó firme"
+    ],
+    "correcta": 2,
+    "explicacion": "Artículo 125.2: 'El recurso extraordinario de revisión se interpondrá, cuando se trate de la causa a) del apartado anterior, dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada.'"
+  }
+]
